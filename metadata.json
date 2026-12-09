@@ -1,0 +1,6 @@
+{
+  "name": "Din Kültürü Ders Planı",
+  "description": "5., 6. ve 7. sınıf Din Kültürü ve Ahlak Bilgisi yıllık ders planı, kazanım takibi ve haftalık işleniş rehberi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
